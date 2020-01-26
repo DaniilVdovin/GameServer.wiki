@@ -73,3 +73,15 @@ Rules have all data about room and players:
 | int | `MatchState` | `0` | info about state match (0 - Waiting players,1-Play) |
 | int | `timer` | `0` | Just match timer |
 
+Well we get Rules and basic info about Room, We need get All users from the Room. You need use variable `CurrentRoom`.
+
+for example `CurrentRoom` have only two methods:
+```cs
+public void GetNewRules();
+public void GetNewUsers();
+```
+Don't have arguments and don't `return`. Just call `GetNewUsers()` if you wanna get users data.
+
+#### >WARNING: `GetNewUsers()` all user data, not from you'r command/group because it's used for get firs table or other UI
+
+#### Good Luck.
