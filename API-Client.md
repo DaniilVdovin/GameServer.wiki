@@ -1,6 +1,6 @@
 Oke now i show how use server API in you'r Unity project
 # Client
-* [Initialization](Initialization)
+* [Initialization](API-Client/Initialization)
 ## Initialization
 First step declare variable CtServer   
 ```cs
