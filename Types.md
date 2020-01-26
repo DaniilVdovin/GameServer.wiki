@@ -1,5 +1,3 @@
-# **Types**
-
 | Type | Value | Description |
 | --- |--- | --- |
 | **Default Types** |
