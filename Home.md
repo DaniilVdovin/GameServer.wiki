@@ -1,1 +1,1 @@
-Welcome to the GameServer wiki!
+Welcome to the wiki!
