@@ -1,5 +1,7 @@
 Oke now i show how use server API in you'r Unity project
-
+# Client
+* [Initialization](Initialization)
+## Initialization
 First step declare variable CtServer   
 ```cs
 private CtServer server;
@@ -20,7 +22,7 @@ private void Server_OnError(object sender, string e){}
 private void Server_OnChangeUser(object sender, EventArgs e){}
 
 ```
-
+## Sing Up / Log In
 Need SingUp or LogIn, for example:
 ```cs
 void SingUp(string name, string email, string password, string leng);
@@ -47,7 +49,7 @@ If user Log in or Sing Up you can find open or create new room. If user wanna ex
 public void Logout();
 ```
 `Logout();` don't have argument because used internal variable `CurrentUser` 
-
+## Room
 If user wanna create Quick Match Just need call `CreateRoom()`
 ```cs
 public void CreateRoom()
@@ -55,6 +57,16 @@ public void CreateRoom()
 `CreateRoom()`don't have argument because used internal variable `CurrentUser`. After create room or join `MainServer` send data about room in internal variable `CurrentRoom`, You can get all info about Current Room.
 
 Perfect we get data about current user from  `MainServer` and get simple data about current room. Now we need get room rules.
-
+## Rules
 Rules have all data about room and players:
-|Type | Default Value| Description |
+
+|Type | Name | Default Value| Description |
+|-----|------|--------------|-------------|
+| int | `BlueUser` | `5` | How much Player can be in Blue command |
+| int | `RedUser` | `5` | How much Player can be in Red command |
+| int | `Alive` | `1` | Available the Room now or no |
+| int | `BlueScore` | `0` | Kills or other score for Blue command |
+| int | `RedScore` | `0` | Kills or other score for Red command |
+| int | `MatchState` | `0` | info about state match (0 - Waiting players,1-Play) |
+| int | `timer` | `0` | Just match timer |
+
