@@ -1,6 +1,9 @@
 Oke now i show how use server API in you'r Unity project
 # Client
-* [Initialization](API-Client/Initialization)
+* [Initialization Server](API-Client#initialization)
+* [Sing Up and Log In](API-Client#sing-up--log-in)
+* [Joint and Create Room](API-Client#room)
+* [Rules Room](API-Client#rules)
 ## Initialization
 First step declare variable CtServer   
 ```cs
